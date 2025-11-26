@@ -145,3 +145,7 @@ Rules:
 - `package.json`
 - `.env.example`
 - `README.md`
+
+## API URL:
+
+https://dashboard.render.com/web/srv-d4jda4gdl3ps73edaqj0/deploys/dep-d4jda4odl3ps73edaqu0
